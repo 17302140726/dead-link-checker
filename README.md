@@ -24,12 +24,13 @@ FOUND 1 broken link(s)
 
 ## Pro edition
 
-Need more? [AgentChip Pro tools](https://agentechip.com) include the full
-**Dead Link Checker Pro**: multi-page batch mode, CSV export, retries with
-backoff, ignore lists, and CI-friendly reporting.
+Need more? **[Dead Link Checker Pro ($19)](https://qiliang.gumroad.com/l/dfyify)** adds
+multi-page batch mode, CSV export, retries with backoff, ignore lists, and
+CI-friendly reporting.
 
-Other Pro tools: LLM Spend Tracker, AP Aging & Duplicate Payment Checker,
-Newsletter Starter, and 30+ more small-business automation kits.
+Pairs well with [Cert Sentinel](https://qiliang.gumroad.com/l/scndto) (TLS expiry)
+and [LLM Spend Tracker](https://qiliang.gumroad.com/l/ninyd) — or browse
+[all 65+ zero-dependency tools](https://qiliang.gumroad.com).
 
 ## License
 
